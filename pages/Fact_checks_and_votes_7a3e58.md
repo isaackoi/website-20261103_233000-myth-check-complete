@@ -530,7 +530,7 @@ The wider question of whether corrections work at all is treated in [Do correcti
 
 13. Joshua L. Kalla and David E. Broockman, “The Minimal Persuasive Effects of Campaign Contact in General Elections: Evidence from 49 Field Experiments”, *American Political Science Review*. [https://doi.org/10.1017/S0003055417000363](https://doi.org/10.1017/S0003055417000363). Accessed 20 October 2026.
 
-14. Alan S. Gerber et al., “How Large and Long-lasting Are the Persuasive Effects of Televised Campaign Ads? Results from a Randomized Field Experiment”, *American Political Science Review*. [https://doi.org/10.1017/S000305541100047X](https://doi.org/10.1017/S000305541100047X). Accessed 20 October 2026.
+14. Alan S. Gerber et al., “How Large and Long-lasting Are the Persuasive Effects of Televised Campaign Ads? Results from a Randomized Field Experiment”, *American Political Science Review*. [https://doi.org/10.1017/S000305541000047X](https://doi.org/10.1017/S000305541000047X). Accessed 20 October 2026.
 
 15. Adam J. Berinsky, “Rumors and Health Care Reform: Experiments in Political Misinformation”, *British Journal of Political Science*. [https://doi.org/10.1017/S0007123415000186](https://doi.org/10.1017/S0007123415000186). Accessed 20 October 2026.
 

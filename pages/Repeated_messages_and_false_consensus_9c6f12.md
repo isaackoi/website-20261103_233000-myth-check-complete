@@ -449,7 +449,7 @@ The repetition mechanisms that manufacture this feeling are covered in [Why repe
 
 5. Solomon Messing and Sean J. Westwood, “Selective Exposure in the Age of Social Media: Endorsements Trump Partisan Source Affiliation When Selecting News Online”, *Communication Research*. [https://doi.org/10.1177/0093650212466406](https://doi.org/10.1177/0093650212466406). Accessed 20 October 2026.
 
-6. Miriam J. Metzger, Andrew J. Flanagin and Ryan B. Medders, “Social and Heuristic Approaches to Credibility Evaluation Online”, *Journal of Communication*. [https://doi.org/10.1111/j.1460-2466.2009.01488.x](https://doi.org/10.1111/j.1460-2466.2009.01488.x). Accessed 20 October 2026.
+6. Miriam J. Metzger, Andrew J. Flanagin and Ryan B. Medders, “Social and Heuristic Approaches to Credibility Evaluation Online”, *Journal of Communication*. [https://doi.org/10.1111/j.1460-2466.2010.01488.x](https://doi.org/10.1111/j.1460-2466.2010.01488.x). Accessed 20 October 2026.
 
 7. Lev Muchnik, Sinan Aral and Sean J. Taylor, “Social Influence Bias: A Randomized Experiment”, *Science*. [https://doi.org/10.1126/science.1240466](https://doi.org/10.1126/science.1240466). Accessed 20 October 2026.
 
@@ -479,7 +479,7 @@ The repetition mechanisms that manufacture this feeling are covered in [Why repe
 
 20. Brendan Nyhan et al., “Like-Minded Sources on Facebook Are Prevalent but Not Polarizing”, *Nature*. [https://doi.org/10.1038/s41586-023-06297-w](https://doi.org/10.1038/s41586-023-06297-w). Accessed 20 October 2026.
 
-21. Sam Wineburg and Sarah McGrew, “Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information”, *Teachers College Record*. [https://doi.org/10.1177/016146811911101102](https://doi.org/10.1177/016146811911101102). Accessed 20 October 2026.
+21. Sam Wineburg and Sarah McGrew, “Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information”, *Teachers College Record*. [https://doi.org/10.1177/016146811912101102](https://doi.org/10.1177/016146811912101102). Accessed 20 October 2026.
 
 22. Soroush Vosoughi, Deb Roy and Sinan Aral, “The Spread of True and False News Online”, *Science*. [https://doi.org/10.1126/science.aap9559](https://doi.org/10.1126/science.aap9559). Accessed 20 October 2026.
 23. Social Science Explainer, “What is the False Consensus Effect? (Easiest Explanation)\|3487”, YouTube. [https://www.youtube.com/watch?v=kyfuotf0YMY](https://www.youtube.com/watch?v=kyfuotf0YMY). Accessed 3 November 2026.

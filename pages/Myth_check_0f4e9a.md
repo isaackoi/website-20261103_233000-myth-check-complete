@@ -537,7 +537,7 @@ Two guides take these questions further: [Why repeated claims feel true]({{ 'why
 
 20. Brendan Nyhan and Jason Reifler, “When Corrections Fail: The Persistence of Political Misperceptions”, *Political Behavior*. [https://doi.org/10.1007/s11109-010-9112-2](https://doi.org/10.1007/s11109-010-9112-2). Accessed 20 October 2026.
 
-21. Ethan Porter and Thomas Wood, “False Alarm: The Truth About Political Mistruths in the Trump Era”, Cambridge University Press. [https://doi.org/10.1017/9781108682506](https://doi.org/10.1017/9781108682506). Accessed 20 October 2026.
+21. Ethan Porter and Thomas Wood, “False Alarm: The Truth About Political Mistruths in the Trump Era”, Cambridge University Press. [https://doi.org/10.1017/9781108688338](https://doi.org/10.1017/9781108688338). Accessed 20 October 2026.
 
 22. Man-pui Sally Chan et al., “Debunking: A Meta-Analysis of the Psychological Efficacy of Messages Countering Misinformation”, *Psychological Science*. [https://doi.org/10.1177/0956797617714579](https://doi.org/10.1177/0956797617714579). Accessed 20 October 2026.
 
@@ -545,7 +545,7 @@ Two guides take these questions further: [Why repeated claims feel true]({{ 'why
 
 24. World Health Organization, “Managing the COVID-19 Infodemic: Promoting Healthy Behaviours and Mitigating the Harm from Misinformation and Disinformation”. [https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation](https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation). Accessed 20 October 2026.
 
-25. Barry Beyerstein, “Whence Cometh the Myth That We Only Use 10% of Our Brains?”, in *Mind Myths*. [https://doi.org/10.1002/9780470713247.ch1](https://doi.org/10.1002/9780470713247.ch1). Accessed 20 October 2026.
+25. Barry Beyerstein, “Whence Cometh the Myth That We Only Use 10% of Our Brains?”, in *Mind Myths*. Accessed 20 October 2026.
 
 26. NHS, “Antibiotics”. [https://www.nhs.uk/conditions/antibiotics/](https://www.nhs.uk/conditions/antibiotics/). Accessed 20 October 2026.
 
@@ -559,7 +559,7 @@ Two guides take these questions further: [Why repeated claims feel true]({{ 'why
 
 31. Jeffrey Burton Russell, *Inventing the Flat Earth: Columbus and Modern Historians*, Praeger. [https://archive.org/details/inventingflatear00russ](https://archive.org/details/inventingflatear00russ). Accessed 20 October 2026.
 
-32. Sam Wineburg and Sarah McGrew, “Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information”, *Teachers College Record*. [https://doi.org/10.1177/016146811911101102](https://doi.org/10.1177/016146811911101102). Accessed 20 October 2026.
+32. Sam Wineburg and Sarah McGrew, “Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information”, *Teachers College Record*. [https://doi.org/10.1177/016146811912101102](https://doi.org/10.1177/016146811912101102). Accessed 20 October 2026.
 
 33. Stanford History Education Group, “Civic Online Reasoning”. [https://cor.inquirygroup.org/](https://cor.inquirygroup.org/). Accessed 20 October 2026.
 

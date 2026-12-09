@@ -645,7 +645,7 @@ The evidence base for these techniques is summarised in [Do corrections work]({{
 
 18. Ullrich K. H. Ecker, Stephan Lewandowsky and David T. W. Tang, “Explicit Warnings Reduce but Do Not Eliminate the Continued Influence of Misinformation”, *Memory & Cognition*. [https://doi.org/10.3758/MC.38.8.1087](https://doi.org/10.3758/MC.38.8.1087). Accessed 20 October 2026.
 
-19. Panayiota Kendeou, Emily R. Smith and Edward J. O’Brien, “Updating During Reading Comprehension: Why Causality Matters”, *Journal of Experimental Psychology: Learning, Memory, and Cognition*. [https://doi.org/10.1037/a002946Updating](https://doi.org/10.1037/a002946Updating). Accessed 20 October 2026.
+19. Panayiota Kendeou, Emily R. Smith and Edward J. O’Brien, “Updating During Reading Comprehension: Why Causality Matters”, *Journal of Experimental Psychology: Learning, Memory, and Cognition*. [https://doi.org/10.1037/a0029468](https://doi.org/10.1037/a0029468). Accessed 20 October 2026.
 
 20. Nadia M. Brashier et al., “Timing Matters When Correcting Fake News”, *Proceedings of the National Academy of Sciences*. [https://doi.org/10.1073/pnas.2020043118](https://doi.org/10.1073/pnas.2020043118). Accessed 20 October 2026.
 
